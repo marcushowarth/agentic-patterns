@@ -16,7 +16,7 @@ The private repo is loaded into every session:
 - **Rules file:** always loaded. Safety rules, communication style, and the guardrails below.
 - **Patterns:** coding conventions, read when a task needs them, and at the start of every new project.
 - **Memories:** one fact per file. Corrections are written down with the reason and how to apply them, so the same mistake isn't made twice.
-- **Skills:** Claude Code skills (`SKILL.md`) for repeated jobs: the daily journal, board reviews, job leads.
+- **Skills:** Claude Code skills (`SKILL.md`) for repeated jobs: the daily journal, board reviews, [job leads](https://github.com/marcushowarth/job-search-kit).
 
 A self-hosted kanban board and wiki sit alongside, reached through two MCP servers I wrote, [KanbanMCP](https://github.com/marcushowarth/KanbanMCP) and [MediaWikiMCP](https://github.com/marcushowarth/MediaWikiMCP). The agent reads and updates tasks and docs there, rather than starting from scratch each conversation.
 
@@ -46,6 +46,8 @@ A self-hosted kanban board and wiki sit alongside, reached through two MCP serve
 | [journal-update](skills/journal-update/SKILL.md) | Writes the session's work onto the right days of a wiki journal, dated from kanban comments and PR merge times rather than memory. It re-reads the page just before each write, because the human edits the same page through the day. |
 
 The skills name a specific Kanboard board and MediaWiki journal layout (column and user IDs, page names). Treat them as worked examples to adapt rather than drop-in tools.
+
+The job-leads skill isn't published here, because the real one sits among real recruiters, employers and pay figures. A hand-written version with a fictional candidate, templates, a UK take-home pay script and a CV export that refuses to leak internal notes is its own repo: [job-search-kit](https://github.com/marcushowarth/job-search-kit).
 
 ## Using them
 
